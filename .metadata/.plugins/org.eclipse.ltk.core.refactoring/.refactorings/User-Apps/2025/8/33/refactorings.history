@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;com.wipro.swathi.userapp&apos; to &apos;com.wipro.sunil.userapp&apos;&#x0D;&#x0A;- Original project: &apos;User-Apps&apos;&#x0D;&#x0A;- Original element: &apos;User-Apps/src/main/java/com.wipro.swathi.userapp&apos;&#x0D;&#x0A;- Renamed element: &apos;User-Apps/src/main/java/com.wipro.sunil.userapp&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings&#x0D;&#x0A;- Rename subpackages of the package" description="Rename package &apos;com.wipro.swathi.userapp&apos;" flags="589830" hierarchical="true" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.wipro.swathi.userapp" name="com.wipro.sunil.userapp" qualified="false" references="true" stamp="1754815936093" textual="false" version="1.0"/>
+</session>

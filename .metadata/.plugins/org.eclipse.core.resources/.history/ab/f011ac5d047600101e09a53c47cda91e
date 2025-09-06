@@ -1,0 +1,34 @@
+package com.solid.examples;
+
+
+interface Keyboard {
+    void type();
+}
+
+class MechanicalKeyboard implements Keyboard {
+    public void type() {
+        System.out.println("Typing on mechanical keyboard");
+    }
+}
+
+class Computer {
+    private Keyboard keyboard;
+    
+    public Computer(Keyboard keyboard) {
+        this.keyboard = keyboard;
+    }
+    
+    public void input() {
+        keyboard.type();
+    }
+}
+
+
+public class DependencyInversionPrinciple {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

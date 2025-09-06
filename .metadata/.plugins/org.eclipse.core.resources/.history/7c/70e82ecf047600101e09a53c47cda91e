@@ -1,0 +1,31 @@
+package com.solid.examples;
+
+
+class Bird {
+    public void fly() {
+        System.out.println("Flying");
+    }
+
+    public static void main(String[] args) {
+        Bird sparrow = new Sparrow();
+        sparrow.fly();
+
+        Bird ostrich = new Ostrich();
+        try {
+            ostrich.fly();
+        } catch (UnsupportedOperationException e) {
+            System.out.println(e.getMessage());
+        }
+    }
+}
+
+class Sparrow extends Bird {
+    // Sparrow can fly
+}
+
+class Ostrich extends Bird {
+    @Override
+    public void fly() {
+        throw new UnsupportedOperationException("Ostrich can't fly");
+    }
+}

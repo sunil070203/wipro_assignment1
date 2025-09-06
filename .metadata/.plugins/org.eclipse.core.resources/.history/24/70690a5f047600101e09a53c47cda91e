@@ -1,0 +1,30 @@
+package com.solid.examples;
+
+public class InterfaceSegregationPrinciple {
+	public static void main(String[] args) {
+		
+	}
+}
+interface Workable {
+    void work();
+}
+
+interface Feedable {
+    void eat();
+}
+
+class HumanWorker implements Workable, Feedable {
+    public void work() {
+        System.out.println("Working");
+    }
+    
+    public void eat() {
+        System.out.println("Eating");
+    }
+}
+
+class RobotWorker implements Workable {
+    public void work() {
+        System.out.println("Working");
+    }
+}

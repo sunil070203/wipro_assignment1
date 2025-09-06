@@ -1,0 +1,25 @@
+package com.java8featu.dms;
+
+import java.util.ArrayList;
+
+interface Greetings {
+	void greet();
+}
+public class lambdaexpression {
+
+	public static void main(String[] args) {
+
+		Greetings g=()->System.out.println("hii brooo");
+	
+	
+	ArrayList<String> arl = new ArrayList<>();
+	arl.add("dms1");
+	arl.add("dms2");
+	arl.add("dms3");
+	arl.add("dms4");
+	
+	for(String s : arl) {
+		System.out.println(arl);
+	}
+	}
+}

@@ -1,0 +1,5 @@
+package com.solid.examples;
+
+public class OpenClose_Principle {
+
+}
